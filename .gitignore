@@ -1,3 +1,15 @@
+**/build/
+build.sh
+**/*armbuilderx*
+**/*.yml
+**/tmp/
+**/out/
+.venv/
+.DS_Store
+*/.DS_Store
+._*
+*/._*
+
 # Prerequisites
 *.d
 

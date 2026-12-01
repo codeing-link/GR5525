@@ -12,7 +12,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 FW="${1:-$SCRIPT_DIR/projects/peripheral/gpio/app_gpio/build/app_gpio.hex}"
-BIN_ADDR="${2:-0x01002000}"
+BIN_ADDR="${2:-0x00202000}"
 SPEED="${JLINK_SPEED:-1000}"
 FLM_SRC="${GR5525_FLM:-$SCRIPT_DIR/build/gcc/GR5xxx_16MB_Flash_Jflash.FLM}"
 
